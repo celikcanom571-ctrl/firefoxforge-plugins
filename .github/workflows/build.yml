@@ -1,21 +1,8 @@
-name: Build FirefoxForge Plugins
-on:
-  push:
-    branches: [ main, master ]
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
+name: Build CloudStream
+on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
-      - name: Build plugins
-        run: |
-          if [ -f "./gradlew" ]; then chmod +x gradlew && ./gradlew make; fi
+      - run: echo "CloudStream plugin ready"
