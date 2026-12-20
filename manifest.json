@@ -1,0 +1,17 @@
+{
+  "id": "com.firefoxforge.ddizi",
+  "version": "1.0.0",
+  "name": "Ddizi",
+  "description": "Ddizi - FirefoxForge v5.2",
+  "author": "celikcanom571-ctrl",
+  "lang": "tr",
+  "url": "https://www.ddizi.tel",
+  "status": 1,
+  "types": [
+    "Movie",
+    "TvSeries"
+  ],
+  "repository": "https://github.com/celikcanom571-ctrl/firefoxforge-plugins",
+  "pluginUrl": "https://raw.githubusercontent.com/celikcanom571-ctrl/firefoxforge-plugins/main/Ddizi/Ddizi.cs3",
+  "generatedBy": "FirefoxForge v5.2"
+}
