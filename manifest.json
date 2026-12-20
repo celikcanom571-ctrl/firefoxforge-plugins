@@ -1,8 +1,8 @@
 {
-  "id": "com.firefoxforge.ddizi",
+  "id": "com.firefoxforge.ddiziprovider",
   "version": "1.0.0",
-  "name": "Ddizi",
-  "description": "Ddizi - FirefoxForge v5.2",
+  "name": "DdiziProvider",
+  "description": "DdiziProvider - FirefoxForge v5.2",
   "author": "celikcanom571-ctrl",
   "lang": "tr",
   "url": "https://www.ddizi.tel",
@@ -12,6 +12,6 @@
     "TvSeries"
   ],
   "repository": "https://github.com/celikcanom571-ctrl/firefoxforge-plugins",
-  "pluginUrl": "https://raw.githubusercontent.com/celikcanom571-ctrl/firefoxforge-plugins/main/Ddizi/Ddizi.cs3",
+  "pluginUrl": "https://raw.githubusercontent.com/celikcanom571-ctrl/firefoxforge-plugins/main/DdiziProvider/DdiziProvider.cs3",
   "generatedBy": "FirefoxForge v5.2"
 }
