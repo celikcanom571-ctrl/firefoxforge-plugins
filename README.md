@@ -1,4 +1,4 @@
-# Ddizi
+# DdiziProvider
 
 FirefoxForge v5.2 ile otomatik oluşturuldu.
 
